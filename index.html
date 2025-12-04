@@ -3,31 +3,141 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Register</title>
+
+    <style>
+        body{
+            background-image: url("./image/bg.jpeg");
+            background-repeat: no-repeat;
+            background-size: 100%;
+            background-position: center;
+            background-attachment: fixed;
+            font-family: sans-serif;
+            color: white;
+        }
+
+        .parent{
+            width: 28%;
+            margin: auto;
+            margin-top: 5%;
+            padding: 25px 30px;
+            border-radius: 10px;
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255,255,255,0.3);
+            text-align: center;
+        }
+
+        .title{
+            margin-bottom: 20px;
+        }
+
+        .form-group{
+            margin-bottom: 18px;
+            font-size: 80%;
+            text-align: left;
+        }
+
+        .input-box{
+            width: 90%;
+            padding: 12px 10px;
+            border: 1px solid white;
+            border-radius: 25px;
+            background-color: inherit;
+            color: white;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        select.input-box{
+            width: 100%;
+        }
+
+        .input-box::placeholder{
+            color: white;
+        }
+        .checkbox-row{
+            display: flex;
+            justify-content: space-between;
+            width: 95%;
+            margin-top: 10px;
+            font-size: 90%;
+        }
+
+        .checkbox-item{
+            width: 25%;
+        }
+
+        .btn{
+            width: 100%;
+            padding: 15px 10px;
+            border: none;
+            margin-top: 10px;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        .btn:hover{
+            background-color: inherit;
+            color: white;
+            border: 1px solid white;
+        }
+    </style>
+
 </head>
 <body>
-    <h1>Registration Form</h1>
-    <form action="./login.html">
-        <input type="text" placeholder="Enter Name" required><br/>
-        <input type="email" placeholder="Enter email"><br/>
-        <input type="password" placeholder="Enter password"><br/>
-        <input type="password" placeholder="Confirm password"><br/>
-        <input type="radio" name="gender">Male
-        <input type="radio" name="gender">Female <br/>
-        <input type="checkbox">10th
-        <input type="checkbox">Inter
-        <input type="checkbox">Diploma
-        <input type="checkbox">B.Tech <br/>
-        Profice Picture: <br/>
-        <input type="file"><br/>
-        <select>
-            <option value="">Select your city</option>
-            <option value="">Vijayawada</option>
-            <option value="">Chennai</option>
-            <option value="">Hyderabad</option>
-        </select>
-        <input type="date">
-        <button>Register</button>
+
+    <form action="./login.html" class="parent">
+
+        <h1 class="title">Registration Form</h1>
+
+        <div class="form-group">
+            <input type="text" class="input-box" placeholder="Enter Name" required>
+        </div>
+
+        <div class="form-group">
+            <input type="email" class="input-box" placeholder="Enter Email">
+        </div>
+
+        <div class="form-group">
+            <input type="password" class="input-box" placeholder="Enter Password">
+        </div>
+
+        <div class="form-group">
+            <input type="password" class="input-box" placeholder="Confirm Password">
+        </div>
+        <div class="form-group">
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+        </div>
+        <div class="form-group checkbox-row">
+            <div class="checkbox-item"><input type="checkbox"> 10th</div>
+            <div class="checkbox-item"><input type="checkbox"> Inter</div>
+            <div class="checkbox-item"><input type="checkbox"> Diploma</div>
+            <div class="checkbox-item"><input type="checkbox"> B.Tech</div>
+        </div>
+
+        <div class="form-group">
+            Profile Picture:<br>
+            <input type="file" style="margin-top:10px;">
+        </div>
+
+        <div class="form-group">
+            <select class="input-box" style="color: black;">
+                <option>Select your city</option>
+                <option>Vijayawada</option>
+                <option>Chennai</option>
+                <option>Hyderabad</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <input type="date" class="input-box">
+        </div>
+
+        <button class="btn">Register</button>
+
     </form>
+
 </body>
 </html>
