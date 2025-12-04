@@ -7,13 +7,18 @@
 
     <style>
         body{
-            background-image: url("./image/bg.jpeg");
-            background-repeat: no-repeat;
-            background-size: 100%;
-            background-position: center;
-            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background: url("./image/bg.jpeg") center/cover no-repeat;
             font-family: sans-serif;
             color: white;
+        }
+        @media(max-width: 768px) {
+            body {
+                background-attachment: scroll;
+                height: 100vh;
+            }
         }
 
         .parent{
@@ -25,6 +30,12 @@
             backdrop-filter: blur(12px);
             border: 1px solid rgba(255,255,255,0.3);
             text-align: center;
+        }
+        @media(max-width: 768px) {
+            .parent {
+                width: 85%;
+                margin-top: 15%;
+            }
         }
 
         .title{
@@ -38,23 +49,25 @@
         }
 
         .input-box{
-            width: 90%;
+            width: 95%;
             padding: 12px 10px;
             border: 1px solid white;
             border-radius: 25px;
-            background-color: inherit;
+            background-color: rgba(255,255,255,0.1);
             color: white;
             margin-top: 5px;
             box-sizing: border-box;
         }
 
         select.input-box{
-            width: 100%;
+            color: black;
+            background-color: white;
         }
 
         .input-box::placeholder{
-            color: white;
+            color: rgb(240,240,240);
         }
+
         .checkbox-row{
             display: flex;
             justify-content: space-between;
@@ -78,7 +91,7 @@
         }
 
         .btn:hover{
-            background-color: inherit;
+            background-color: rgba(255,255,255,0.1);
             color: white;
             border: 1px solid white;
         }
@@ -106,10 +119,12 @@
         <div class="form-group">
             <input type="password" class="input-box" placeholder="Confirm Password">
         </div>
+
         <div class="form-group">
             <input type="radio" name="gender"> Male
             <input type="radio" name="gender"> Female
         </div>
+
         <div class="form-group checkbox-row">
             <div class="checkbox-item"><input type="checkbox"> 10th</div>
             <div class="checkbox-item"><input type="checkbox"> Inter</div>
@@ -123,7 +138,7 @@
         </div>
 
         <div class="form-group">
-            <select class="input-box" style="color: black;">
+            <select class="input-box">
                 <option>Select your city</option>
                 <option>Vijayawada</option>
                 <option>Chennai</option>
